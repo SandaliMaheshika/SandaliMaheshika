@@ -47,52 +47,31 @@
 
 ---
 
-<h2 align="center">⌜ Tech Stack ⌟</h2>
+<h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="43" height="43" alt="Java"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="43" height="43" alt="Python"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="43" height="43" alt="TypeScript"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="43" height="43" alt="JavaScript"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="43" height="43" alt="React"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="43" height="43" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45" height="45" alt="TypeScript"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45" height="45" alt="React"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
 </p>
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="38" height="38" alt="Docker"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" width="38" height="38" alt="AWS"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="38" height="38" alt="REST API"/>
-  &nbsp;
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="38" height="38" alt="GraphQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="48" height="40" alt="AWS"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/fastapi/009688" width="40" height="40" alt="REST API"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" width="40" height="40" alt="GraphQL"/>
 </p>
-
-<br/>
-
----
-
-<h2 align="center">⌜ Connect With Me ⌟</h2>
-
-<p align="center">
-  <a href="https://github.com/SandaliMaheshika">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/maheshika1964/">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:maheshikasandali691@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF" alt="Email"/>
-  </a>
-</p>
-
 <br/>
 
 <div align="center">
